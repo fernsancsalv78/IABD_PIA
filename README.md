@@ -8,18 +8,21 @@ Esta tarea inicial se divide en 4 subtareas, que se indican a continuación:
 
     |![pantallazo de la creación de la cuenta en GitHub](images/signup_github_1.png)|![pantallazo de la bienvenida a la cuenta de GitHub](images/signup_github_2.png)|
     |---|---|
+    |*pantalla de registro*|*pantalla de bienvenida*|
 
-2. Crear allí mi primer repositorio, al que he llamado [IABD_PIA](https://github.com/fernsancsalv78/IABD_PIA)
+3. Crear allí mi primer repositorio, al que he llamado [IABD_PIA](https://github.com/fernsancsalv78/IABD_PIA)
 
     |![pantallazo del repositorio](images/first_repo.png)|
     |---|
+    |*pantalla del repositorio*|
 
-3. Crear este documento [README](https://github.com/fernsancsalv78/IABD_PIA/blob/main/README.md) en dicho repositorio, describiendo la propia tarea
+5. Crear este documento [README](https://github.com/fernsancsalv78/IABD_PIA/blob/main/README.md) en dicho repositorio, describiendo la propia tarea
 
     |![pantallazo de la edición del documento README en lenguaje MarkDown](images/edit_readme.png)|
     |---|
+    |*pantalla de edición del README*|
 
-4. Crear un archivo "[Hola Mundo](src/hola.py)" en [Python](https://www.python.org/), lo cual he hecho siguiendo las indicaciones del [Tutorial Oficial de Python](https://docs.python.org/es/3.13/tutorial/index.html) que recomienda la [Guía de principiantes de Python](https://wiki.python.org/python/getting-started/BeginnersGuide.html)
+7. Crear un archivo "[Hola Mundo](src/hola.py)" en [Python](https://www.python.org/), lo cual he hecho siguiendo las indicaciones del [Tutorial Oficial de Python](https://docs.python.org/es/3.13/tutorial/index.html) que recomienda la [Guía de principiantes de Python](https://wiki.python.org/python/getting-started/BeginnersGuide.html)
     ```python
     # Mi primer programa en Python
     print("\n    ¡¡¡¡ Hola Mundo !!!!  :D\n")
@@ -29,3 +32,4 @@ Esta tarea inicial se divide en 4 subtareas, que se indican a continuación:
     ```
     |![pantallazo del fichero de código fuente de "Hola Mundo"](images/source_hola.png)|![pantallazo de la ejecución de mi "Hola Mundo" en Python](images/exec_hola.png)|
     |---|---|
+    |*pantalla de edición del fichero de código*|*pantalla de ejecución del programa*|
