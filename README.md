@@ -20,6 +20,8 @@ Esta tarea inicial se divide en 4 subtareas, que se indican a continuación:
     |---|
 
 4. Crear un archivo "[Hola Mundo](src/hola.py)" en [Python](https://www.python.org/), lo cual he hecho siguiendo las indicaciones de la [Guía de principiantes de Python](https://wiki.python.org/python/getting-started/BeginnersGuide.html)
-
+    ```python
+    print("¡Hola Mundo!")
+    ```
     |![pantallazo del fichero de código fuente de "Hola Mundo"](images/source_hola.png)|
     |---|
