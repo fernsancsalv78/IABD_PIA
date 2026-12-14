@@ -5,6 +5,9 @@ Este repositorio ha sido creado como parte de la **tarea PIA01** de la asignatur
 
 Esta tarea inicial consiste en:
 1. Crearme una cuenta en [GitHub](https://github.com), para lo que he elegido el nombre de usuario [fernsancsalv78](https://github.com/fernsancsalv78)
+![pantallazo de la creación de la cuenta en GitHub](images/signup_github_1.png)     ![pantallazo de la bienvenida a la cuenta de GitHub](images/signup_github_2.png)
 2. Crear allí mi primer repositorio, al que he llamado [IABD_PIA](https://github.com/fernsancsalv78/IABD_PIA)
+![pantallazo del repositorio](images/first_repo.png)
 3. Crear este documento [README](https://github.com/fernsancsalv78/IABD_PIA/blob/main/README.md) en dicho repositorio, describiendo la propia tarea
+![pantallazo de la edición del documento README en lenguaje MarkDown](images/edit_readme.png)
 4. Crear un archivo "[Hola Mundo]()" en [Python](https://www.python.org/), lo cual he hecho siguiendo las indicaciones de la [Guía de principiantes de Python](https://wiki.python.org/python/getting-started/BeginnersGuide.html)
